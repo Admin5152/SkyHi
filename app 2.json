@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "SkyHi Weather",
+    "slug": "skyhi-weather",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/SkyHi_Logo.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/SkyHi_Logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.skyhi.weather"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/SkyHi_Logo.png",
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.skyhi.weather"
+    },
+    "web": {
+      "favicon": "./assets/SkyHi_Logo.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "This app needs access to location to show weather for your current location."
+        }
+      ]
+    ]
+  }
+}
