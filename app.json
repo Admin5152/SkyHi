@@ -22,7 +22,11 @@
         "backgroundColor": "#000000"
       },
       "edgeToEdgeEnabled": true,
-      "package": "com.skyhi.weather"
+      "package": "com.skyhi.weather",
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
     },
     "web": {
       "favicon": "./assets/SkyHi_Logo.png"
@@ -35,6 +39,11 @@
         }
       ],
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "7176bdea-5e2b-41ea-8b16-561df62a4021"
+      }
+    }
   }
 }

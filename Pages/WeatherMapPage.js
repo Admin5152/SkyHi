@@ -251,7 +251,7 @@ export default function WeatherMapPage() {
         </View>
 
         {/* UV Index - Note: Not available in free API */}
-        <View style={styles.detailCard}>
+        {/* <View style={styles.detailCard}>
           <View style={styles.cardHeader}>
             <Ionicons name="sunny" size={24} color="#FFD700" />
             <Text style={styles.cardTitle}>UV Index</Text>
@@ -264,7 +264,7 @@ export default function WeatherMapPage() {
               </Text>
             </View>
           </View>
-        </View>
+        </View>*/}
 
         {/* Visibility */}
         <View style={styles.detailCard}>
